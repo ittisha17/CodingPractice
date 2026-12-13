@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ittisha17/CodingPractice/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ittisha17/CodingPractice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1657-determine-if-two-strings-are-close](https://github.com/ittisha17/CodingPractice/tree/master/1657-determine-if-two-strings-are-close) |
+| [1844-replace-all-digits-with-characters](https://github.com/ittisha17/CodingPractice/tree/master/1844-replace-all-digits-with-characters) |
 | [2301-match-substring-after-replacement](https://github.com/ittisha17/CodingPractice/tree/master/2301-match-substring-after-replacement) |
 ## Array
 |  |
