@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/ittisha17/CodingPractice/tree/master/1631-path-with-minimum-effort) |
 | [1856-maximum-subarray-min-product](https://github.com/ittisha17/CodingPractice/tree/master/1856-maximum-subarray-min-product) |
 | [1975-maximum-matrix-sum](https://github.com/ittisha17/CodingPractice/tree/master/1975-maximum-matrix-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ittisha17/CodingPractice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/ittisha17/CodingPractice/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2256-minimum-average-difference](https://github.com/ittisha17/CodingPractice/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/ittisha17/CodingPractice/tree/master/2295-replace-elements-in-an-array) |
@@ -338,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1463-cherry-pickup-ii](https://github.com/ittisha17/CodingPractice/tree/master/1463-cherry-pickup-ii) |
 | [1631-path-with-minimum-effort](https://github.com/ittisha17/CodingPractice/tree/master/1631-path-with-minimum-effort) |
 | [1975-maximum-matrix-sum](https://github.com/ittisha17/CodingPractice/tree/master/1975-maximum-matrix-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ittisha17/CodingPractice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ittisha17/CodingPractice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Simulation
 |  |
@@ -693,6 +695,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1235-maximum-profit-in-job-scheduling](https://github.com/ittisha17/CodingPractice/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1406-stone-game-iii](https://github.com/ittisha17/CodingPractice/tree/master/1406-stone-game-iii) |
 | [1463-cherry-pickup-ii](https://github.com/ittisha17/CodingPractice/tree/master/1463-cherry-pickup-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ittisha17/CodingPractice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2305-fair-distribution-of-cookies](https://github.com/ittisha17/CodingPractice/tree/master/2305-fair-distribution-of-cookies) |
 ## Heap (Priority Queue)
 |  |
