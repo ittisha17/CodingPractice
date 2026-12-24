@@ -242,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/ittisha17/CodingPractice/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/ittisha17/CodingPractice/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/ittisha17/CodingPractice/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/ittisha17/CodingPractice/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/ittisha17/CodingPractice/tree/master/0371-sum-of-two-integers) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ittisha17/CodingPractice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0650-2-keys-keyboard](https://github.com/ittisha17/CodingPractice/tree/master/0650-2-keys-keyboard) |
@@ -949,4 +950,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ittisha17/CodingPractice/tree/master/0005-longest-palindromic-substring) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ittisha17/CodingPractice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
