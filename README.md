@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1657-determine-if-two-strings-are-close](https://github.com/ittisha17/CodingPractice/tree/master/1657-determine-if-two-strings-are-close) |
 | [1844-replace-all-digits-with-characters](https://github.com/ittisha17/CodingPractice/tree/master/1844-replace-all-digits-with-characters) |
 | [2301-match-substring-after-replacement](https://github.com/ittisha17/CodingPractice/tree/master/2301-match-substring-after-replacement) |
+| [3894-traffic-signal-color](https://github.com/ittisha17/CodingPractice/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/ittisha17/CodingPractice/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1406-stone-game-iii](https://github.com/ittisha17/CodingPractice/tree/master/1406-stone-game-iii) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ittisha17/CodingPractice/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3886-sum-of-sortable-integers](https://github.com/ittisha17/CodingPractice/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/ittisha17/CodingPractice/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -352,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/ittisha17/CodingPractice/tree/master/0258-add-digits) |
 | [0735-asteroid-collision](https://github.com/ittisha17/CodingPractice/tree/master/0735-asteroid-collision) |
 | [2295-replace-elements-in-an-array](https://github.com/ittisha17/CodingPractice/tree/master/2295-replace-elements-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/ittisha17/CodingPractice/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
